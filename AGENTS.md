@@ -29,6 +29,10 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
+## Architecture decisions
+
+- Keep the student portfolio as a single page in `src/routes/index.tsx`; its sections are one connected profile rather than separate destinations.
+
 ## Linting
 
 The `lint` script runs Oxlint with the rules in `oxlint.config.ts`.
