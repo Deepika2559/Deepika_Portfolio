@@ -1,0 +1,6 @@
+[build]
+  command = "bun run build"
+  # On Netlify, Nitro builds with its `netlify` preset: static assets go to `dist/`
+  # and the SSR server function goes to `.netlify/functions-internal/`, which Netlify
+  # picks up automatically. There is no `dist/client` directory in this build.
+  publish = "dist"
